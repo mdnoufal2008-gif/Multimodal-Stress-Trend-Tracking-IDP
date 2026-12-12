@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+python-multipart
+praat-parselmouth
+librosa
+soundfile
+numpy
+scipy
+scikit-learn
+shap
+gTTS
+pydub
+streamlit
+plotly
+requests
